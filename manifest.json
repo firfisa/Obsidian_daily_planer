@@ -1,0 +1,11 @@
+{
+	"id": "time-block-planner",
+	"name": "Time Block Planner",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "智能时间块规划器 - 科学的时间管理和任务调度系统，支持智能任务分解、容错机制和华为日历集成",
+	"author": "Firfis",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
